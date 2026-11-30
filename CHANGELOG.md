@@ -3,7 +3,7 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 Versioning is similar to [semver](https://semver.org) but is more flexible and similar to how linux does it, and uses custom tags (like `-dev` and `-rc`).
 
-## Unreleased
+## 0.11-dev - 2026-11-30
 
 ### Added
 - `arch/x86_32/boot/multiboot.h`, `arch/x86_32/boot/multiboot.S`, `arch/x86_32/boot/hw_init.c`, `arch/x86_32/boot/grub/grub.cfg`, `include/novium/boot_info.h`, and `mm/page_alloc.c` migrated the boot protocol from Multiboot 1 to Multiboot 2 (`0xE85250D6`), parsing 8-byte aligned tags for the memory map, `initrd.img` module, and `800x600x32` linear framebuffer.
